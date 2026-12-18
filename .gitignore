@@ -1,0 +1,20 @@
+# 1. Seluruh isi folder data, data_rapi, dan log
+data/
+data_rapi/
+log/
+.env
+
+# 2. Hasil rapi (hasil_rapi_xxx)
+hasil_rapi_*
+
+# 3. index.html
+index.html
+
+# 4. Log kirim (log_kirim_xxx)
+log_kirim_*
+
+# 5. Rencana perbaikan (rencana_perbaikan_...)
+rencana_perbaikan_*
+
+# 6. Res (res-...)
+res-*

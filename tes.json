@@ -1,0 +1,56 @@
+[{
+    "expected_updated_at": "2026-12-17T17:17:06.448Z",
+    "expected_assignment_id": "5b6a4d6b-5a39-4503-927f-3d300c59d862",
+    "kasus_items": [
+        {
+            "case_key": "NT_MINUS",
+            "status": "WAJAR_VALID",
+            "catatan": "PEDAGANG JAJANAN ANAK - ANAK (YUSMIATI)"
+        },
+        {
+            "case_key": "MISSING_VALUE_9999",
+            "status": "PERLU_PERBAIKAN",
+            "usulan_items": [
+                {
+                    "variabel_kuesioner": "[Blok II] R31a. Pendapatan sebulan terakhir: nilai produksi/penjualan/pendapatan barang dan jasa",
+                    "deskripsi_usulan": "Imputasi nilai error",
+                    "nilai_usulan": "105000",
+                    "keterangan_pjk": "Imputasi nilai error"
+                },
+                {
+                    "variabel_kuesioner": "[Blok II] R32b. Nilai aset selain tanah dan bangunan (akhir bulan lalu)",
+                    "deskripsi_usulan": "Imputasi nilai error",
+                    "nilai_usulan": "105000",
+                    "keterangan_pjk": "Imputasi nilai error"
+                }
+            ]
+        }
+    ],
+    "extra_usulan_items": []
+},
+{
+    "expected_updated_at": null,
+    "expected_assignment_id": "603eda5b-5aa9-465d-ad38-a9dccb7f9fbc",
+    "kasus_items": [
+        {
+            "case_key": "MISSING_VALUE_9999",
+            "status": "PERLU_PERBAIKAN",
+            "usulan_items": [
+                {
+                    "variabel_kuesioner": "[Blok II] R28b. Nilai aset selain tanah dan bangunan (31 Des 2025)",
+                    "deskripsi_usulan": "imputasi",
+                    "nilai_usulan": "105000",
+                    "keterangan_pjk": "imputasi"
+                },
+                {
+                    "variabel_kuesioner": "[Blok II] R28a. Nilai aset tanah dan bangunan (31 Des 2025)",
+                    "deskripsi_usulan": "imputasi",
+                    "nilai_usulan": "105000",
+                    "keterangan_pjk": "imputasi"
+                }
+            ]
+        }
+    ],
+    "extra_usulan_items": []
+}
+]
